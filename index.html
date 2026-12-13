@@ -20,12 +20,10 @@
   code { background: #ece7dc; padding: .1rem .3rem; border-radius: .2rem; }
 </style>
 <script>
-(function () {{
-  // Le chemin est CONSERVÉ : une ancienne adresse (…/liseuse/doc/S1/) arrive
-  // sur lesolvivant.fr, dont la page 404 ramène les codes aux identifiants.
-  var chemin = location.pathname.replace(/^\/?(Publications\/)?(liseuse\/|Outils\/|technique\/)?/i, '');
-  location.replace('https://lesolvivant.fr/' + chemin + location.search + location.hash);
-}})();
+(function () {
+  // Redirection unique vers la racine de lesolvivant.fr (aucun mapping de chemin).
+  location.replace('https://lesolvivant.fr/');
+})();
 </script>
 </head>
 <body>
